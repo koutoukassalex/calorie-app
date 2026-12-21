@@ -136,8 +136,8 @@ lib/
 ## 🚀 How to Run & Build
 
 ### Prerequisites:
-- **Flutter SDK:** `>= 3.29.0` (`Dart >= 3.8.0 < 4.0.0`, CI runs Flutter `3.47.9` / Dart `3.13.7`)
-- **Android SDK:** `minSdk 23`, `compileSdk 36`, core library desugaring enabled (Java 17)
+- **Flutter SDK:** `>= 3.29.0` (`Dart >= 3.8.0 < 4.0.0`, CI runs Flutter `3.50.3` / Dart `3.14.3` on `stable`)
+- **Android SDK:** `minSdk 24`, `compileSdk 36`, Gradle `9.5.0`, AGP `9.3.1`, Kotlin `2.4.20`, core library desugaring enabled (Java 17)
 - **Android Studio / Xcode** for mobile emulation or deployment
 
 ### Running Locally:
